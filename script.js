@@ -38,7 +38,7 @@
     e.preventDefault();
 
     emailjs.sendForm(
-      "service_da4e79z",      // Service ID
+      "service_nu15kyg",      // Service ID
       "template_zuu9fbd",     // Template ID
       e.target
     ).then(
